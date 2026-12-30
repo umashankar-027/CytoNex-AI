@@ -1,0 +1,16 @@
+Dataset/
+data/
+artifacts/
+legacy/
+.venv/
+__pycache__/
+*.h5
+*.keras
+*.zip
+.ipynb_checkpoints/
+.env
+
+samples/
+*.log
+dataset_gallery.png
+preview-cytonex.png
