@@ -1,0 +1,47 @@
+{
+  "test_accuracy": 0.9358177781105042,
+  "test_loss": 0.18561606109142303,
+  "train_images": 2251,
+  "validation_images": 482,
+  "test_images": 483,
+  "classification_report": {
+    "Benign": {
+      "precision": 0.9354838709677419,
+      "recall": 0.7733333333333333,
+      "f1-score": 0.8467153284671532,
+      "support": 75.0
+    },
+    "Malignant early Pre-B": {
+      "precision": 0.9517241379310345,
+      "recall": 0.9324324324324325,
+      "f1-score": 0.9419795221843004,
+      "support": 148.0
+    },
+    "Malignant Pre-B": {
+      "precision": 0.9056603773584906,
+      "recall": 0.993103448275862,
+      "f1-score": 0.9473684210526315,
+      "support": 145.0
+    },
+    "Malignant Pro-B": {
+      "precision": 0.9572649572649573,
+      "recall": 0.9739130434782609,
+      "f1-score": 0.9655172413793104,
+      "support": 115.0
+    },
+    "accuracy": 0.9358178053830227,
+    "macro avg": {
+      "precision": 0.9375333358805561,
+      "recall": 0.9181955643799723,
+      "f1-score": 0.9253951282708489,
+      "support": 483.0
+    },
+    "weighted avg": {
+      "precision": 0.9366929348629917,
+      "recall": 0.9358178053830227,
+      "f1-score": 0.9344089497506526,
+      "support": 483.0
+    }
+  },
+  "split": "image-level; not patient-independent"
+}
